@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ This Source Code Form is subject to the terms of the Mozilla Public
+  ~ License, v. 2.0. If a copy of the MPL was not distributed with this
+  ~ file, You can obtain one at https://mozilla.org/MPL/2.0/.
+  -->
+<resources>
+    <plural name="migrate_config_title">
+        <item quantity="other">迁移 %1$d 个条目</item>
+    </plural>
+    <plural name="migrate_all_confirm">
+        <item quantity="other">迁移 %1$d 个条目？</item>
+    </plural>
+    <plural name="migrate_copy_all_confirm">
+        <item quantity="other">复制 %1$d 个条目？</item>
+    </plural>
+    <plural name="recent_chapters">
+        <item quantity="other">30 天内有 %1$d 个新章节</item>
+    </plural>
+    <plural name="categories_items">
+        <item quantity="other">%1$d 部作品</item>
+    </plural>
+    <plural name="downloads_chapters_queued">
+        <item quantity="other">%1$d 个章节已加入队列</item>
+    </plural>
+    <plural name="manga_num_chapters">
+        <item quantity="other">%1$d 章</item>
+    </plural>
+    <plural name="library_delete_downloads_confirm">
+        <item quantity="other">要删除 %1$d 个条目在服务器和本设备上的全部下载吗？</item>
+    </plural>
+    <plural name="delete_downloads_confirm">
+        <item quantity="other">要删除 %1$d 个章节在服务器上的下载吗？</item>
+    </plural>
+    <plural name="remove_from_library_confirm">
+        <item quantity="other">要将 %1$d 个条目从书库中移除吗？</item>
+    </plural>
+    <plural name="migrate_entry_chapters">
+        <item quantity="other">%1$d 章 · 最新 %2$s</item>
+    </plural>
+</resources>
