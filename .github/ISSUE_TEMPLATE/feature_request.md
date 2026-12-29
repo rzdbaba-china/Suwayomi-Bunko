@@ -1,27 +1,27 @@
 ---
-name: "🌟 Feature request"
-title: "[Feature Request] <short description>"
-about: "Suggest a feature to improve the project"
+name: "🌟 功能建议"
+title: "[功能] <一句话描述>"
+about: "为项目提出新功能建议"
 labels: "enhancement"
 ---
 
-**PLEASE READ THIS**
+**请先阅读**
 
-I acknowledge that:
+请确认以下各项：
 
-- I have updated to the latest version of the app.
-- If this is a request for adding/changing an extension it should be brought up to your extension repo
-- I have searched the existing issues and this is a new ticket **NOT** a duplicate or related to another open issue
-- I will fill out the title and the information in this template
+- 我已更新到最新版本
+- 若属于新增 / 修改图源的请求，应提交到对应的图源仓库
+- 我已搜索过现有 Issue，确认这不是重复或相关问题的重复提交
+- 我会填写标题与模板中的信息
 
-Note that the issue will be automatically closed if you do not fill out the title or requested information.
+未填写标题或必要信息的 Issue 会被自动关闭。
 
-**DELETE THIS SECTION IF YOU HAVE READ AND ACKNOWLEDGED IT**
+**确认无误后请删除本节**
 
 ---
 
-## What feature should be added to Bunko?
-Explain What the feature is and how it should work in detail. Remove this line after you are done.
+## 希望 Bunko 增加什么功能？
+详细说明这是什么功能、应如何工作。填写后删除本行。
 
-##  Why/Project's Benefit/Existing Problem
-Explain why this should be added. Remove this line after you are done.
+## 为什么需要 / 对项目的价值 / 现存问题
+说明为什么应该加入该功能。填写后删除本行。
