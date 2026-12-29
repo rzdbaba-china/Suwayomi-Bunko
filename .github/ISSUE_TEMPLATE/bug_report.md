@@ -1,40 +1,40 @@
 ---
-name: "🐞 Bug report"
-title: "[Bug] <short description>"
-about: "Report a bug"
+name: "🐞 缺陷报告"
+title: "[缺陷] <一句话描述>"
+about: "报告一个缺陷"
 labels: "bug"
 ---
 
-**PLEASE READ THIS**
+**请先阅读**
 
-I acknowledge that:
+请确认以下各项：
 
-- I have updated to the latest version of the app
-- If this is a request for adding/changing an extension it should be brought up to your extension repo
-- I have searched the existing issues and this is a new ticket **NOT** a duplicate or related to another open issue
-- I will fill out the title and the information in this template
+- 我已更新到最新版本
+- 若属于新增 / 修改图源的请求，应提交到对应的图源仓库
+- 我已搜索过现有 Issue，确认这不是重复或相关问题的重复提交
+- 我会填写标题与模板中的信息
 
-Note that the issue will be automatically closed if you do not fill out the title or requested information.
+未填写标题或必要信息的 Issue 会被自动关闭。
 
-**DELETE THIS SECTION IF YOU HAVE READ AND ACKNOWLEDGED IT**
+**确认无误后请删除本节**
 
 ---
 
-## Device information
-- Bunko version: (Example: v1.0.0)
-- Server version: (Example: v2.1.1970)
-- Android version: (Example: Android 15)
-- Server JVM version: (Example: Same as Client or OpenJDK 8u301)
+## 设备信息
+- Bunko 版本：（例如 v1.0.0）
+- 服务器版本：（例如 v2.1.1970）
+- Android 版本：（例如 Android 15）
+- 服务器 JVM 版本：（例如与客户端相同，或 OpenJDK 8u301）
 
-## Steps to reproduce
-1. First Step
-2. Second Step
+## 复现步骤
+1. 第一步
+2. 第二步
 
-### Expected behavior
-Describe what should have happened. Remove this line after you are done.
+### 期望结果
+描述本来应该发生什么。填写后删除本行。
 
-### Actual behavior
-Describe what happens instead. Remove this line after you are done.
+### 实际结果
+描述实际发生了什么。填写后删除本行。
 
-## Other details
-Describe additional details If necessary. Remove this line after you are done.
+## 其他信息
+如有需要，补充其他细节。填写后删除本行。
