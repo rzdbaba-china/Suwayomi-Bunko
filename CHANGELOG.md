@@ -1,125 +1,141 @@
-# changelog
+# 更新日志
 
-all notable changes to bunko, newest first.
+Bunko 的所有重要改动，最新的在最上面。
+
+## 简体中文版（基于 1.2.2）
+
+在原版 1.2.2 基础上完成整体中文化，安装后即为简体中文界面；服务器地址、书库与阅读进度都不受影响。
+
+### 新增
+
+- **界面全量中文化。** 除应用名称 `Bunko` 外，全部 753 条界面文案均已翻译为简体中文（原中文条目仅 250 条且存在机翻与术语混乱）。
+- **补齐中文章节复数资源。** 新增 `values/zh-rCN/plurals.xml`，中文不区分单复数，11 条复数资源统一使用 `other` 形式。
+- **统一的术语表。** 书库、图源、扩展、章节、汉化组、追踪、角标、分类、迁移、无痕模式、条漫（长条）、更新日程、阅读历史等术语在全应用内保持一致；品牌名（Bunko、Suwayomi、Discord、SyncYomi、CBZ、AMOLED、FlareSolverr、AniList、MyAnimeList、GitHub、Kindle、WireGuard）保留英文。
+- **文档中文化。** 本 README、桌面端说明、更新日志与 Issue 模板均改为中文。
+
+### 说明
+
+- 中文化只改动 `i18n` 资源与文档，不涉及业务代码与接口。
+- 图源设置页在条目标题为空时的兜底文案 `No title` 仍为英文（属极端边缘情况，后续版本处理）。
 
 ## 1.2.2
 
-updates in place over 1.2.1; your settings carry over. needs android 8.0 or newer.
+在原版本上就地升级，设置会保留；需要 Android 8.0 及以上。
 
-### new
+### 新增
 
-- **bunko for desktop.** your library on linux and windows, with the same progress and per-entry options.
-- **sync.** more → sync sets up your server's syncyomi sync and starts one (#15).
-- **page number.** the reader can show the current and total pages. turn it on in settings → reader (#14).
-- **cache limits.** settings → advanced sets how much space covers and chapter pages may take. cached chapters also open when their source is down (#12).
-- **stop a library update.** the library menu can end one when a source never answers.
+- **桌面版 Bunko。** 在 Linux 与 Windows 上使用书库，阅读进度与按条目设置与安卓端一致。
+- **同步。** 「更多 → 同步」可配置服务器的 SyncYomi 同步并发起一次同步（#15）。
+- **页码显示。** 阅读器可显示当前页与总页数，在「设置 → 阅读器」中开启（#14）。
+- **缓存上限。** 「设置 → 高级」可设定封面与章节页面最多占用多少空间；已缓存的章节在图源不可用时也能打开（#12）。
+- **停止书库更新。** 某个图源一直无响应时，可从书库菜单中止本次更新。
 
-### fixed
+### 修复
 
-- **simple login.** signing in works again, also on suwayomi 2.4.2372 and newer.
-- **backups and extension files.** restoring a backup and installing an `.apk` or `.jar` work again.
-- **webtoon reader.** it no longer freezes after a few long chapters (#13).
-- **reader position.** the reader reopens on the right page after android closes it, and no longer marks the chapter as read.
-- **battery.** no connection stays open in the background unless the server is downloading or updating.
-- **error screens.** messages are centered above the bottom bar (#10, thanks to @radwire for #11).
+- **简单认证登录。** 登录恢复正常，Suwayomi 2.4.2372 及更新的版本同样可用。
+- **备份与扩展文件。** 恢复备份、安装 `.apk` 或 `.jar` 扩展恢复正常。
+- **条漫阅读器。** 连续阅读多个长章节后不再卡死（#13）。
+- **阅读位置。** 安卓系统回收阅读器后重新进入会回到正确的页码，且不再误标为已读。
+- **耗电。** 除非服务器正在下载或更新，后台不再保持连接。
+- **错误提示。** 提示文字居中显示在底部栏上方（#10，感谢 @radwire 的 #11）。
 
 ## 1.2.1
 
-updates in place over 1.2.0.
+在原版本上就地升级。
 
-### fixed
+### 修复
 
-- **delete after reading.** the chapter you finish is removed from the server as soon as you leave the reader, not a while later.
-- **chapters you scroll past** count as read, even if the last page flew by.
-- **reader jumps.** scrolling while a chapter is loading no longer slides you back through earlier chapters or drops you at the end of the next one.
+- **读完即删。** 读完的章节会在离开阅读器时立即从服务器删除，而不再延迟一段时间。
+- **滚动越过的章节** 也会计为已读，即使最后一页一闪而过。
+- **阅读器跳页。** 章节加载时滚动，不会再退回前面的章节，也不会落到下一章末尾。
 
 ## 1.2.0
 
-updates in place over 1.1.3.
+在原版本上就地升级。
 
-### new
+### 新增
 
-- **recent releases.** schedule → recent shows when each title in your library last got a chapter, and which have gone quiet, so a source that stopped working stands out.
-- **delete after reading.** server downloads can be removed once you finish a chapter. turn it on in settings → library.
-- **compare before migrating.** the migrate dialog shows chapter counts and last uploads for both entries.
-- **batch migration.** migrate many titles at once, from the library or browse → migrate.
-- **duplicate and missing source warnings.** adding a title you already have from another source, or opening one whose extension is gone, offers to migrate.
-- **new category from the picker.** every category popup can create one.
+- **最近更新。** 「更新日程 → 最近更新」显示书库中每部作品最后一次获得新章节的时间，以及哪些作品已经沉寂，便于发现失效的图源。
+- **读完即删。** 读完一章后可删除服务器上的下载，在「设置 → 书库」中开启。
+- **迁移前对比。** 迁移对话框会显示两个条目的章节数与最近上传时间。
+- **批量迁移。** 可从书库或「浏览 → 迁移」一次迁移多部作品。
+- **重复与图源缺失提示。** 添加同名作品、或打开扩展已被移除的条目时，会提示迁移。
+- **分类弹窗内新建。** 每个分类选择弹窗都能直接新建分类。
 
-### fixed
+### 修复
 
-- **library category edits** no longer drop titles from categories you didn't re-tick.
-- **reader menu.** next and previous chapter no longer jump back.
-- **webtoon reader.** scrolling between chapters keeps your place.
-- **backup restore** reports failures instead of saying "done" right away.
+- **书库分类编辑** 不再把未重新勾选的分类中的作品移出。
+- **阅读器菜单。** 上一章 / 下一章不再跳错。
+- **条漫阅读器。** 章节之间滚动时保持当前位置。
+- **备份恢复** 失败时会如实报错，不再立即显示「完成」。
 
-### polish
+### 优化
 
-- **theme colours.** screen titles and cover titles follow your theme.
+- **主题配色。** 页面标题与封面标题跟随主题配色。
 
 ## 1.1.3
 
-updates in place over 1.1.2.
+在原版本上就地升级。
 
-### new
+### 新增
 
-- **migration.** move a title to another source from the entry's ⋮ menu, or from browse → migrate, which lists your library by source. read chapters, bookmarks, categories and trackers come along. migrate replaces the old entry, copy keeps both.
-- **hide continue reading.** library → display, or settings → library, turns the floating card off.
-- **formatted descriptions.** bold, italics, lists, headings and links in entry descriptions now render properly.
+- **迁移。** 可从条目的 ⋮ 菜单把作品迁移到其他图源，或从「浏览 → 迁移」按图源查看书库；已读章节、书签、分类与追踪会一并迁移。「迁移」会替换旧条目，「复制」则两者都保留。
+- **隐藏「继续阅读」。** 在「书库 → 显示」或「设置 → 书库」中可关闭悬浮卡片。
+- **富文本简介。** 条目简介中的加粗、斜体、列表、标题与链接可正常渲染。
 
-### fixed
+### 修复
 
-- **sharp manhwa pages.** tall webtoon strips load at full resolution instead of blurry.
-- **chapter swipes.** swiping into the next chapter starts on its first page.
-- **download queue.** each chapter shows once, with its real progress.
-- **download ring.** the progress ring fills in the entry's accent colour.
-- **extensions.** only the one you install shows a spinner, and its sources appear in the sources tab right away.
+- **韩漫页面清晰度。** 长条漫画页面以原始分辨率加载，不再模糊。
+- **章节滑动。** 滑入下一章时从第一页开始。
+- **下载队列。** 每章只显示一次，并显示真实进度。
+- **下载进度环。** 进度环使用条目自身的主色。
+- **扩展。** 只有正在安装的扩展显示进度，其图源会立即出现在图源页。
 
 ## 1.1.2
 
-updates in place over 1.1.1.
+在原版本上就地升级。
 
-### fixed
+### 修复
 
-- **force-fit width in the webtoon reader.** with force-fit on and max width unrestricted, every page now fills the screen width, not just the first.
-- **auto-scroll.** tapping the screen while it runs no longer freezes the app. a tap now pauses it.
+- **条漫阅读器的强制贴合宽度。** 开启强制贴合且最大宽度不限时，每一页都会铺满屏幕宽度，而不再只有第一页生效。
+- **自动滚动。** 自动滚动过程中点击屏幕不再导致应用卡死，改为暂停滚动。
 
 ## 1.1.1
 
-updates in place over 1.1.0.
+在原版本上就地升级。
 
-### fixed
+### 修复
 
-- **trackers auto update progress.** finishing a chapter, or marking chapters read by hand, now moves anilist, myanimelist and other trackers forward on their own. trackers only ever move forward, and a tracker that's down never blocks your progress.
-- **entry filters work.** filter, sort and display in an entry's chapter sheet now apply as you tap. taps made while they were broken were still saved, so if a title suddenly shows fewer chapters than expected, reset it from the ⋮ menu in that sheet.
-- **source on the entry screen.** the entry header shows which source a title comes from, next to its status.
+- **追踪服务自动更新进度。** 读完一章或手动标记已读后，AniList、MyAnimeList 等追踪服务会自动前进；追踪进度只增不退，某个追踪服务不可用也不会阻塞阅读。
+- **条目筛选生效。** 条目章节面板中的筛选、排序与显示会即时生效。此前失效期间的点击仍被保存，若某部作品显示的章节数异常偏少，可在该面板的 ⋮ 菜单中重置。
+- **条目页显示图源。** 条目页顶部会在状态旁显示作品来自哪个图源。
 
 ## 1.1.0
 
-updates in place over 1.0.0; your settings carry over untouched.
+在原版本上就地升级，设置原样保留。
 
-### new
+### 新增
 
-- **statistics.** more → statistics shows library, chapter and tracker totals in one place, including how many entries the server will actually include in a global update.
-- **status banners.** "offline", "downloaded only" and "incognito mode" now sit under the status bar on every screen. offline waits 1.5 s before appearing, so a momentary hiccup doesn't flash at you.
-- **more ways to filter and sort.** filters: started, bookmarked. sorts: last read, latest uploaded chapter, latest fetched chapter, last update check, total chapters, downloaded chapters.
-- **pinned global search.** all / pinned chips, for when you only care about the sources you pinned.
-- **`.apk` and `.jar` extensions.** the file picker accepts both.
-- **port auto-detection.** leave the port empty and bunko finds it on save. an explicit port, in the field or in the url, always wins.
+- **统计。** 「更多 → 统计」集中展示书库、章节与追踪的总量，包括服务器实际会纳入全局更新的条目数。
+- **状态横幅。** 「离线」「仅已下载」「无痕模式」会显示在每个页面的状态栏下方；离线状态延迟 1.5 秒出现，避免瞬时抖动闪烁。
+- **更多筛选与排序。** 筛选：已开始、已收藏；排序：最近阅读、最新上传章节、最新获取章节、最近检查更新、章节总数、已下载章节。
+- **置顶图源的全局搜索。** 新增「全部 / 已置顶」切换，只在置顶图源中搜索。
+- **`.apk` 与 `.jar` 扩展。** 文件选择器同时接受这两种格式。
+- **端口自动识别。** 端口留空时保存会自动探测；输入框或地址中显式指定的端口优先。
 
-### faster
+### 更快
 
-- **cache-first loading.** the library and entry screens paint from a local cache and then catch up with the server. a failed refresh after a cache hit stays quiet.
-- **schedule remembers anilist.** release statuses are kept for six hours, so reopening the tab no longer waits on anilist. pull-to-refresh skips the cache.
+- **缓存优先加载。** 书库与条目页先用本地缓存渲染，再与服务器对齐；缓存命中后刷新失败不会打扰。
+- **更新日程缓存 AniList。** 连载状态缓存六小时，再次打开该页无需等待 AniList；下拉刷新会跳过缓存。
 
-### polish
+### 优化
 
-- **skeletons instead of spinners** on first loads for the library, entry, source browse, sources list and extensions.
-- **continue reading** is a floating card above the bottom navigation. it collapses while you scroll and hides during selection and search.
-- **animated bottom navigation icons**, plus smoother transitions and press feedback across lists.
-- **truthful connection errors.** if both the primary and the fallback url fail, you see both messages; a missing password reads as "unauthorized" instead of a vague network error.
-- **tab counts** only count titles actually in your library, and the last category you used is restored.
+- **骨架屏取代转圈**，用于书库、条目、图源浏览、图源列表与扩展的首次加载。
+- **「继续阅读」** 改为底部导航上方的悬浮卡片，滚动时收起，选择与搜索时隐藏。
+- **底部导航图标动画**，并优化列表过渡与按压反馈。
+- **更准确的连接错误。** 主地址与备用地址都失败时会分别提示；缺少密码显示为「未授权」，而不是笼统的网络错误。
+- **页签计数** 只统计书库中实际存在的作品，并会恢复上次使用的分类。
 
 ## 1.0.0
 
-the first release. server-first suwayomi client: graphql, jetpack compose, dual-origin urls, per-entry filters, dynamic accents, offline chapters, trackers.
+首个版本。服务器优先的 Suwayomi 客户端：GraphQL、Jetpack Compose、双地址、按条目筛选、动态取色、章节离线、追踪服务。
